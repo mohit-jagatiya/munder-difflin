@@ -6,6 +6,8 @@ visually verify the map without launching Electron. Usage:
 import json, sys, os
 from PIL import Image, ImageDraw, ImageFont
 
+import utils.transport
+import utils.session
 HERE = os.path.dirname(__file__)
 ASSETS = os.path.abspath(os.path.join(HERE, '..', '..', 'src', 'renderer', 'src', 'assets'))
 
